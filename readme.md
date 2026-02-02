@@ -98,9 +98,9 @@ Only the **regularization strategy** is changed.
 
 Adds a penalty term to the cost function:
 
-\[
+$$
 J = J\_{\text{cross-entropy}} + \frac{\lambda}{2m} \sum_l \|W^{[l]}\|^2
-\]
+$$
 
 This discourages large weights and encourages simpler models.
 
